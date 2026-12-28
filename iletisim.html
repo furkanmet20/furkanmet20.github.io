@@ -1,13 +1,59 @@
-<!-- Bu dosyada bu bölümün Türkçe ve İngilizce metinlerini düzenleyebilirsin. -->
+<!-- İLETİŞİM — Bağlantıları ve metinleri bu dosyadan düzenleyebilirsin. -->
+<style>
+  #contact { max-width: 1120px; padding-top: 110px; padding-bottom: 110px; background-image: radial-gradient(circle at 5% 18%, #b9afff 0 1px, transparent 2px), radial-gradient(circle at 92% 12%, #d4cfff 0 1px, transparent 2px), radial-gradient(circle at 57% 8%, #a99aff 0 1px, transparent 2px), radial-gradient(circle at 85% 88%, #a99aff 0 1px, transparent 2px), radial-gradient(circle at 12% 85%, #d4cfff 0 1px, transparent 2px); }
+  #contact .contact-intro { text-align: center; margin-bottom: 50px; }
+  #contact .contact-intro h2 { margin-bottom: 12px; }
+  #contact .contact-intro p { margin: 0 auto; max-width: 620px; }
+  #contact .contact-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 54px; align-items: start; }
+  #contact h3 { margin: 0 0 22px; font-size: 1.2rem; }
+  #contact .contact-details { padding: 22px 0; }
+  #contact .contact-row { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; }
+  #contact .contact-icon { display: grid; place-items: center; flex: 0 0 46px; width: 46px; height: 46px; border-radius: 50%; background: #292344; color: #b3a5ff; font-size: 1rem; font-weight: 700; }
+  #contact .contact-text { min-width: 0; }
+  #contact .contact-text strong { display: block; font-size: .88rem; }
+  #contact .contact-text a { color: #c3c3d2; overflow-wrap: anywhere; }
+  #contact .contact-text a:hover, #contact .social-links a:hover { color: #c1b8ff; }
+  #contact .social-heading { margin: 35px 0 13px; font-size: .96rem; }
+  #contact .social-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  #contact .social-links a { border: 1px solid #38344f; border-radius: 9px; padding: 8px 12px; color: #e3e0f5; font-size: .88rem; }
+  #contact .contact-form { background: #181a29; border: 1px solid #303247; border-radius: 16px; padding: 30px; box-shadow: 0 15px 35px #0003; }
+  #contact .contact-form label { display: block; margin: 15px 0 6px; color: #e1dff1; font-size: .9rem; font-weight: 600; }
+  #contact .contact-form input, #contact .contact-form textarea { width: 100%; color: #f4f3ff; background: #10111b; border: 1px solid #3c3b54; border-radius: 8px; padding: 12px 14px; font: inherit; }
+  #contact .contact-form textarea { min-height: 125px; resize: vertical; }
+  #contact .contact-form input:focus, #contact .contact-form textarea:focus { outline: 2px solid #a79aff; outline-offset: 2px; }
+  #contact .contact-form button { border: 0; cursor: pointer; margin-top: 18px; font: inherit; font-weight: 700; }
+  #contact .contact-form .form-note { margin: 13px 0 0; font-size: .84rem; line-height: 1.5; }
+  @media (max-width: 700px) { #contact .contact-layout { grid-template-columns: 1fr; gap: 24px; } #contact .contact-form { padding: 22px; } #contact .contact-details { padding: 0; } }
+</style>
 <section id="contact" class="section">
-<div class="label"
-      data-tr="Bağlantıda kalalım"
-      data-en="Let's connect">Bağlantıda kalalım</div>
-<h2
-      data-tr="İletişim"
-      data-en="Contact">İletişim</h2>
-<p
-      data-tr="Çalışmalarımı ve öğrenme yolculuğumu GitHub üzerinden takip edebilirsin."
-      data-en="You can follow my work and learning journey on GitHub.">Çalışmalarımı ve öğrenme yolculuğumu GitHub üzerinden takip edebilirsin.</p>
-<a class="contact-link" href="https://github.com/furkanmet20" target="_blank" rel="noopener noreferrer">GitHub · furkanmet20</a>
+  <div class="contact-intro">
+    <div class="label" data-tr="Bağlantıda kalalım" data-en="Let's connect">Bağlantıda kalalım</div>
+    <h2 data-tr="İletişime Geç" data-en="Get in Touch">İletişime Geç</h2>
+    <p data-tr="Bir fikrin, sorun veya paylaşmak istediğin bir şey mi var? Bana ulaşabilirsin." data-en="Have an idea, a question, or something to share? Feel free to get in touch.">Bir fikrin, sorun veya paylaşmak istediğin bir şey mi var? Bana ulaşabilirsin.</p>
+  </div>
+  <div class="contact-layout">
+    <div class="contact-details">
+      <h3 data-tr="İletişim Bilgileri" data-en="Contact Information">İletişim Bilgileri</h3>
+      <div class="contact-row"><span class="contact-icon" aria-hidden="true">@</span><div class="contact-text"><strong data-tr="E-posta" data-en="Email">E-posta</strong><a href="mailto:furkanmet20@gmail.com">furkanmet20@gmail.com</a></div></div>
+      <div class="contact-row"><span class="contact-icon" aria-hidden="true">GH</span><div class="contact-text"><strong>GitHub</strong><a href="https://github.com/furkanmet20" target="_blank" rel="noopener noreferrer">github.com/furkanmet20</a></div></div>
+      <h3 class="social-heading" data-tr="Diğer hesaplarım" data-en="Connect with me">Diğer hesaplarım</h3>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/furkan-mete-902095428/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://huggingface.co/furkanmete" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+        <a href="https://www.kaggle.com/furkanmete" target="_blank" rel="noopener noreferrer">Kaggle</a>
+      </div>
+    </div>
+    <form class="contact-form" onsubmit="var f=this; var subject=encodeURIComponent(document.documentElement.lang==='en'?'Portfolio contact':'Portföy iletişim'); var body=encodeURIComponent((document.documentElement.lang==='en'?'Name: ':'Ad: ')+f.elements.senderName.value+'\n'+(document.documentElement.lang==='en'?'Email: ':'E-posta: ')+f.elements.senderEmail.value+'\n\n'+f.elements.message.value); window.location.href='mailto:furkanmet20@gmail.com?subject='+subject+'&amp;body='+body; return false;">
+      <h3 data-tr="Mesaj Gönder" data-en="Send a Message">Mesaj Gönder</h3>
+      <label for="contact-name" data-tr="Adın" data-en="Your Name">Adın</label>
+      <input id="contact-name" name="senderName" autocomplete="name" required maxlength="100">
+      <label for="contact-email" data-tr="E-posta adresin" data-en="Your Email">E-posta adresin</label>
+      <input id="contact-email" name="senderEmail" type="email" autocomplete="email" required maxlength="254">
+      <label for="contact-message" data-tr="Mesajın" data-en="Your Message">Mesajın</label>
+      <textarea id="contact-message" name="message" required maxlength="3000"></textarea>
+      <button class="button" type="submit" data-tr="E-posta taslağı oluştur" data-en="Create email draft">E-posta taslağı oluştur</button>
+      <p class="form-note" data-tr="Bu düğme e-posta uygulamanı açar; göndermeden önce mesajını gözden geçirebilirsin." data-en="This opens your email app so you can review your message before sending.">Bu düğme e-posta uygulamanı açar; göndermeden önce mesajını gözden geçirebilirsin.</p>
+    </form>
+  </div>
 </section>
+
